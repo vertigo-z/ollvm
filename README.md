@@ -5,13 +5,13 @@
   <br/>
 </p>
 
-<p>ollvm (obfuscator llvm) plugin ported to llvm 23.1.1. add bogus control flow, flattening, splitting, substitution to obfuscate your C/C++ code.</p>
+<p>ollvm (obfuscator llvm) plugin ported to llvm 23. add bogus control flow, flattening, splitting, substitution, and string encryption to obfuscate your C/C++ code.</p>
 
 ## usage:
 
 **use with clang:**
 ```
-clang -fpass-plugin=libObfuscation.so -mllvm -fla -mllvm -bcf -mllvm -sub -mllvm -split file.c -o output-file
+clang -fpass-plugin=libObfuscation.so -mllvm -fla -mllvm -bcf -mllvm -sub -mllvm -split -mllvm -sobf file.c -o output-file
 ```
 
 **compile:**
