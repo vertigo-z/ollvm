@@ -1,6 +1,7 @@
 #include "BogusControlFlow.h"
 #include "Flattening.h"
 #include "SplitBasicBlock.h"
+#include "StringObfuscation.h"
 #include "Substitution.h"
 #include "llvm/Passes/PassBuilder.h"
 #include "llvm/Plugins/PassPlugin.h"
@@ -21,6 +22,7 @@ llvm::PassPluginLibraryInfo getObfuscationPluginInfo() {
         PB.registerOptimizerLastEPCallback(
             [](llvm::ModulePassManager &MPM, OptimizationLevel Level,
                ThinOrFullLTOPhase) {
+          MPM.addPass(StringObfuscationPass());
           MPM.addPass(createModuleToFunctionPassAdaptor(SubstitutionPass()));
         });
       }};

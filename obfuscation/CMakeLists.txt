@@ -21,6 +21,7 @@ add_library(Obfuscation MODULE
   Utils.cpp
   SplitBasicBlock.cpp
   Flattening.cpp
+  StringObfuscation.cpp
   Plugin.cpp
 )
 
