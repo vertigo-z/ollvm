@@ -11,7 +11,7 @@
 
 **use with clang:**
 ```
-clang -fpass-plugin=libObfuscation.so -mllvm -fla -mllvm -bcf -mllvm -sub -mllvm -split -mllvm -sobf file.c -o output-file
+clang -fpass-plugin=./libObfuscation.so -mllvm -fla -mllvm -bcf -mllvm -sub -mllvm -split -mllvm -sobf file.c -o output-file
 ```
 
 **compile:**
